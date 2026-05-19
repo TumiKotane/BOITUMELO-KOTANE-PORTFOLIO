@@ -1,0 +1,26 @@
+import { Skill } from "@/types";
+
+export const skills: Skill[] = [
+  { name: "JavaScript (ES6+)", icon: "javascript", category: "Languages" },
+  { name: "TypeScript", icon: "typescript", category: "Languages" },
+  { name: "Python", icon: "python", category: "Languages" },
+  { name: "C", icon: "c", category: "Languages" },
+  { name: "PHP", icon: "php", category: "Languages" },
+  { name: "SQL", icon: "sql", category: "Languages" },
+  { name: "React", icon: "react", category: "Frameworks" },
+  { name: "React Native", icon: "react-native", category: "Frameworks" },
+  { name: "Vue.js", icon: "vuejs", category: "Frameworks" },
+  { name: "Node.js", icon: "nodejs", category: "Frameworks" },
+  { name: "Express.js", icon: "express", category: "Frameworks" },
+  { name: "Next.js", icon: "nextjs", category: "Frameworks" },
+  { name: "MySQL", icon: "mysql", category: "Databases" },
+  { name: "PostgreSQL", icon: "postgresql", category: "Databases" },
+  { name: "MongoDB", icon: "mongodb", category: "Databases" },
+  { name: "Redis", icon: "redis", category: "Databases" },
+  { name: "AWS (EC2, S3)", icon: "aws", category: "DevOps" },
+  { name: "Docker", icon: "docker", category: "DevOps" },
+  { name: "Git/GitHub", icon: "github", category: "DevOps" },
+  { name: "VS Code", icon: "vscode", category: "Tools" },
+  { name: "Postman", icon: "postman", category: "Tools" },
+  { name: "Figma", icon: "figma", category: "Tools" },
+];
