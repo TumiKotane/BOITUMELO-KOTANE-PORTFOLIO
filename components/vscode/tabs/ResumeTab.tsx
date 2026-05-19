@@ -14,7 +14,7 @@ export default function ResumeTab() {
             <span className="text-[#858585]">README.md</span>
           </div>
           <a
-            href="/Boitumelo_Kotane_Resume.pdf"
+            href="/images/projects/Boitumelo_Kotane_Resume.pdf"
             download
             className="flex items-center gap-2 px-4 py-2 bg-[#007acc] hover:bg-[#1a8fd1] text-white text-[13px] font-medium rounded-md transition-colors"
           >
