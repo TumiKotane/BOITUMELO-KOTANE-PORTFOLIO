@@ -7,30 +7,38 @@ export const experience: TimelineItem[] = [
     organization: "Edhost Pty Ltd",
     dateRange: "Aug 2023 - Present",
     description:
-      "Building backend APIs and full-stack applications. Key projects: Lefase (video streaming platform — GraphQL, PostgreSQL, Redis, Docker) and AllNetworks (fibre/LTE coverage aggregator — TypeScript, Jest, CI/CD). Focus on API design, security, and infrastructure.",
+      "Building full-stack web and mobile applications with a focus on backend API development, payment system integration, real-time multi-service architecture, and AI-augmented systems. Key projects: Mouthful Foods (payments API, wallet service), Lefase (GraphQL video streaming platform), LSA Dashboard (real-time live scoring with RAG validation), Smart Class SA (multi-tenant AI ed-tech), and AllNetworks (coverage aggregator API).",
   },
   {
     type: "work",
     title: "Student Technical Mentor",
-    organization: "ALX",
+    organization: "ALX (Holberton School)",
     dateRange: "May 2023 - March 2024",
     description:
-      "Mentored 20+ students through software engineering fundamentals. Conducted code reviews and provided technical guidance on projects.",
+      "Mentored 20+ students in software engineering fundamentals, data structures, algorithms, and web development. Conducted code reviews and debugging sessions; facilitated pair programming and hands-on coding sessions in Python, C, JavaScript, and full-stack web development.",
   },
   {
     type: "education",
     title: "Software Engineering Certificate",
     organization: "ALX (Holberton School)",
-    dateRange: "2022 - 2023",
+    dateRange: "2023 - 2024",
     description:
-      "Intensive full-stack software engineering program covering low-level programming, web development, and DevOps.",
+      "Intensive full-stack software engineering program covering low-level programming (C), web development, DevOps, and system design.",
   },
   {
     type: "education",
-    title: "Data Science Introduction",
-    organization: "Regenesys",
-    dateRange: "2024",
+    title: "BSc Computer Science (Incomplete)",
+    organization: "IIE Varsity College",
+    dateRange: "2019 - 2020",
     description:
-      "Foundational data science program covering statistical analysis and data-driven decision making.",
+      "Coursework: Programming, data structures, algorithms, databases, web & mobile development, software testing, networking.",
+  },
+  {
+    type: "education",
+    title: "Data Science Introduction Certificate",
+    organization: "Regenesys Business Institute",
+    dateRange: "2021",
+    description:
+      "Foundational data science program covering statistical analysis, data-driven decision making, and introduction to machine learning concepts.",
   },
 ];

@@ -10,23 +10,33 @@ export default function AboutSection() {
         </h2>
 
         <p className="text-body text-text-primary mb-4 max-w-3xl">
-          I&apos;m a Software Engineer at Edhost, where I build and maintain
-          full-stack web applications and collaborate with cross-functional teams
-          to deliver scalable solutions. My passion lies in creating clean,
-          performant code that solves real-world problems.
+          I&apos;m a Software Engineer with 4 years of experience building and
+          deploying full-stack web and mobile applications. I specialise in
+          backend API development, payment system integration, real-time
+          multi-service architecture, and AI-augmented systems (RAG, vector
+          search).
+        </p>
+
+        <p className="text-body text-text-secondary mb-4 max-w-3xl">
+          At Edhost, I&apos;ve delivered production-grade systems handling live
+          Paystack and Stripe transactions, escrow flows for marketplace
+          platforms, GraphQL APIs powering video streaming with real-time
+          WebSocket subscriptions, and RAG-powered AI assistants for event
+          validation and curriculum-grounded tutoring.
         </p>
 
         <p className="text-body text-text-secondary mb-4 max-w-3xl">
           Based in Gauteng, South Africa, I bring experience across the full
           development stack — from React and React Native on the frontend to
-          Node.js and cloud infrastructure on the backend.
+          Node.js, GraphQL, and cloud infrastructure on the backend, with a
+          growing focus on AI/ML integration in production systems.
         </p>
 
         <p className="text-body text-text-secondary max-w-3xl">
           Beyond building software, I&apos;m committed to growing the developer
           community. As a Student Technical Mentor at ALX, I mentored 20+
           students through software engineering fundamentals, conducting code
-          reviews and providing technical guidance on their projects.
+          reviews and facilitating pair programming sessions.
         </p>
       </AnimationWrapper>
     </SectionContainer>

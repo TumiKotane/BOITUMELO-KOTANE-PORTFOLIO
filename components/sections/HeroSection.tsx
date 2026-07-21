@@ -8,10 +8,11 @@ const titles = [
   "Software Engineer",
   "Full-Stack Developer",
   "Backend & API Specialist",
+  "AI Systems Engineer",
 ];
 
 const tagline =
-  "Crafting scalable web and mobile solutions with modern technologies";
+  "Building scalable backends, payment systems, real-time architecture & AI-augmented applications";
 
 export default function HeroSection() {
   const currentTitle = useTextCycler(titles, 3000);

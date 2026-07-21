@@ -12,6 +12,8 @@ const categoryOrder: SkillCategory[] = [
   "Languages",
   "Frameworks",
   "Databases",
+  "AI/ML",
+  "Payments",
   "DevOps",
   "Tools",
 ];

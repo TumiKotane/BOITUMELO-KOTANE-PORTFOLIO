@@ -4,6 +4,8 @@ const allCategories: SkillCategory[] = [
   "Languages",
   "Frameworks",
   "Databases",
+  "AI/ML",
+  "Payments",
   "DevOps",
   "Tools",
 ];
@@ -19,6 +21,8 @@ export function groupSkillsByCategory(
     Languages: [],
     Frameworks: [],
     Databases: [],
+    "AI/ML": [],
+    Payments: [],
     DevOps: [],
     Tools: [],
   };

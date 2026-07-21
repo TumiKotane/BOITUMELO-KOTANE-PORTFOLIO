@@ -7,6 +7,8 @@ export type SkillCategory =
   | "Languages"
   | "Frameworks"
   | "Databases"
+  | "AI/ML"
+  | "Payments"
   | "DevOps"
   | "Tools";
 
